@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+  outline: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.light-theme {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+.light-theme .card {
+  background-color: #fff;
+  color: #000;
+}
+
+.container {
+  background-color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card {
+  background-color: #222;
+  color: white;
+  padding: 1rem;
+  min-height: 80vh;
+  width: 60%;
+  overflow-y: auto;
+  border-radius: 0.75rem;
+  font-size: 1.2rem;
+}
+
+.card-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+input {
+  border: 1px solid #e805a4;
+  padding: 0.5rem;
+  border-radius: 0.6rem;
+  width: 80%;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  border: 1px solid #e805a4;
+  border-radius: 0.6rem;
+  padding: 0.5rem;
+  background-color: orange;
+  color: white;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: white;
+  color: black;
+}
+
+#addTodoButton {
+  width: 19%;
+  margin-bottom: 1rem;
+}
+
+.li-style {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 0.6rem;
+  margin: 1rem 0;
+  transition: all 0.3s;
+}
+
+.completed span:first-child {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.li-style:hover {
+  background-color: #111;
+}
+
+.bg-success {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  color: black;
+  background-color: #ddffdd;
+  border-left: 6px solid #04aa6d;
+}
+
+.bg-danger {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  color: black;
+  background-color: #ffdddd;
+  border-left: 6px solid #f44336;
+}
+
+/* Tablet: stack with reduced width */
+@media (max-width: 1024px) {
+  .task-counts {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .task-box {
+    width: 80%;
+    margin: 0.5rem 0;
+    font-size: 1rem;
+  }
+  .todo-form {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  input, #addTodoButton {
+    width: 100%;
+  }
+}
+
+/* Mobile: full width stack */
+@media (max-width: 600px) {
+  .task-counts {
+    padding: 0.5rem;
+  }
+
+  .task-box {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+  .todo-form {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  input, #addTodoButton {
+    width: 100%;
+  }
+}
+
+
+#message {
+  transition: all 0.5s ease;
+}
+
+.task-counts {
+  display: flex;
+  justify-content: space-between;
+  margin: 1.5rem auto;
+  max-width: 600px;
+  padding: 1rem;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.task-box {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem;
+  margin: 0 0.5rem;
+  border-radius: 8px;
+  background-color: #ffffff;
+  border: 2px solid #ddd;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+
+.task-box:nth-child(1) { background-color: #e3f2fd; }  
+.task-box:nth-child(2) { background-color: #d0f0c0; }  
+.task-box:nth-child(3) { background-color: #ffe0b2; }
+
+

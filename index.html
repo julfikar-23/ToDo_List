@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My ToDo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+<body>
+    <div class="theme-toggle">
+        <button onclick="toggleTheme()" class="btn">Toggle Theme</button>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h1 class="card-title">My ToDo List</h1>
+            <div class="card-body">
+                <form class="todo-form">
+                    <input type="text" placeholder="Enter a todo here" id="inputTodo" required>
+                    <button type="submit" id="addTodoButton" class="btn">Add Todo</button>
+                </form>
+                <div id="filters">
+                    <button class="btn" onclick="filterTodos('all')">All</button>
+                    <button class="btn" onclick="filterTodos('completed')">Completed</button>
+                    <button class="btn" onclick="filterTodos('pending')">Pending</button>
+                </div>
+                <p id="message"></p>
+                <ul id="lists"></ul>
+                <div class="task-counts">
+                    <div class="task-box">Total<br><span id="taskTotal">0</span></div>
+                    <div class="task-box">Completed<br><span id="taskCompleted">0</span></div>
+                    <div class="task-box">Pending<br><span id="taskPending">0</span></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
